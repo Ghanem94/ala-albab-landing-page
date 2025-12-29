@@ -1,26 +1,83 @@
-@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap');
 
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🎨 BRAND COLORS - Extracted from Logo */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Primary Brand Color - Yellow/Gold from logo */
+  --brand-primary: #F4B41A;
+  --brand-primary-hover: #e5a711;
+  --brand-primary-light: #FFF9F0;
+
+  /* Secondary Brand Color - Deep Navy Blue from logo */
+  --brand-secondary: #1E3A8A;
+  --brand-secondary-dark: #172554;
+
+  /* Accent Color - Red/Orange from logo */
+  --brand-accent: #C8432E;
+  --brand-accent-hover: #b33a26;
+
+  /* Supporting Color - Blue from logo */
+  --brand-blue: #2563EB;
+
+  /* Neutral Colors */
+  --brand-cream: #FFF9F0;
+  --brand-light-yellow: #FFF4E0;
+  --brand-white: #FFFFFF;
+  --brand-gray-50: #F9FAFB;
+  --brand-gray-100: #F3F4F6;
+  --brand-gray-200: #E5E7EB;
+  --brand-gray-300: #D1D5DB;
+  --brand-gray-500: #6B7280;
+  --brand-gray-600: #4B5563;
+  --brand-gray-700: #374151;
+  --brand-gray-800: #1F2937;
+  --brand-gray-900: #111827;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Cairo', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--brand-cream);
+  color: var(--brand-gray-900);
+}
+
+/* RTL Support */
+[dir="rtl"] {
+  direction: rtl;
+}
+
+[dir="ltr"] {
+  direction: ltr;
+}
+
+/* Custom Scrollbar with Brand Colors */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--brand-cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--brand-primary);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--brand-primary-hover);
 }

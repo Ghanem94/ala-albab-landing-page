@@ -1,36 +1,132 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# على الباب - Landing Page
+
+A modern, professional, fully responsive landing page for a local delivery service built with Next.js, TypeScript, and Tailwind CSS.
+
+## Features
+
+- ✅ **Modern Tech Stack**: Next.js 14+ with App Router, TypeScript, Tailwind CSS
+- ✅ **Bilingual Support**: Arabic (RTL) and English (LTR) with language switcher
+- ✅ **Fully Responsive**: Mobile-first design that works on all devices
+- ✅ **Brand Colors**: Extracted from logo - Yellow (#F4B41A), Navy (#1E3A8A), Red (#C8432E)
+- ✅ **8 Components**: Hero, Services, Why Us, Partners, Contact, Footer, Language Switcher, Floating WhatsApp
+- ✅ **SEO Optimized**: Proper meta tags and semantic HTML
+- ✅ **Smooth Animations**: Fade-in, slide-up, and hover effects
+- ✅ **Clean Code**: TypeScript, component-based architecture, no inline styles
+
+## Project Structure
+
+```
+ala-albab-landing-page/
+├── src/
+│   ├── app/
+│   │   ├── layout.tsx          # Root layout with SEO metadata
+│   │   ├── page.tsx             # Main page with all sections
+│   │   └── globals.css          # Global styles with Cairo font
+│   ├── components/
+│   │   ├── HeroSection.tsx
+│   │   ├── ServicesSection.tsx
+│   │   ├── WhyUsSection.tsx
+│   │   ├── PartnersSection.tsx
+│   │   ├── ContactSection.tsx
+│   │   ├── Footer.tsx
+│   │   ├── LanguageSwitcher.tsx
+│   │   └── FloatingWhatsAppButton.tsx
+│   └── lib/
+│       └── translations/
+│           ├── ar.ts            # Arabic translations
+│           └── en.ts            # English translations
+├── public/
+│   └── logo.png                 # Brand logo
+├── tailwind.config.ts           # Tailwind configuration with brand colors
+└── tsconfig.json                # TypeScript configuration
+
+```
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
+- Node.js 18+ installed
+- npm or yarn package manager
+
+### Installation
+
+1. Install dependencies:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Run the development server:
+```bash
+npm run dev
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Build for Production
 
-## Learn More
+```bash
+npm run build
+npm start
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Customization
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Update Contact Information
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Edit the following files to update phone numbers and social media links:
 
-## Deploy on Vercel
+- `src/components/HeroSection.tsx` - Lines 11-12
+- `src/components/PartnersSection.tsx` - Line 11
+- `src/components/ContactSection.tsx` - Lines 15-17
+- `src/components/Footer.tsx` - Lines 12-13
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Replace the placeholder values:
+- `whatsappNumber`: Your WhatsApp number (format: 1234567890)
+- `phoneNumber`: Your phone number
+- `facebookUrl`: Your Facebook page URL
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Update Brand Colors
+
+Edit `tailwind.config.ts` to change the color scheme:
+
+```typescript
+colors: {
+  primary: {
+    yellow: '#F4B41A',  // Your primary yellow
+    navy: '#1E3A8A',    // Your navy blue
+    red: '#C8432E',     // Your red accent
+    blue: '#2563EB',    // Your blue accent
+  },
+},
+```
+
+### Add/Edit Content
+
+All content is stored in translation files:
+- Arabic: `src/lib/translations/ar.ts`
+- English: `src/lib/translations/en.ts`
+
+## Technologies Used
+
+- **Framework**: Next.js 14+ (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
+- **Font**: Cairo (Google Fonts)
+
+## Browser Support
+
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+- Mobile browsers
+
+## License
+
+This project is created for على الباب delivery service.
+
+---
+
+Built with ❤️ using Next.js and Tailwind CSS
